@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روحانيات | الشفاء الروحي وقراءة الفنجان والكف</title>
+    <meta name="description" content="روحانيات - موقع متخصص في الشفاء الروحي، قراءة الفنجان، قراءة الكف، والطاقة الروحانية. اكتشف أسرار الروح والطاقة.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="mystic-eye">
+                <div class="eye-outer">
+                    <div class="eye-inner"></div>
+                </div>
+            </div>
+            <p class="loader-text">روحانيات</p>
+        </div>
+    </div>
+
+    <!-- Floating Particles Background -->
+    <div id="particles-container"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">روحانيات</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link">من نحن</a></li>
+                <li><a href="#services" class="nav-link">خدماتنا</a></li>
+                <li><a href="#coffee-reading" class="nav-link">قراءة الفنجان</a></li>
+                <li><a href="#palm-reading" class="nav-link">قراءة الكف</a></li>
+                <li><a href="#healing" class="nav-link">الشفاء الروحي</a></li>
+                <li><a href="#testimonials" class="nav-link">آراء العملاء</a></li>
+                <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="stars"></div>
+            <div class="stars2"></div>
+            <div class="stars3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge fade-in-up">✦ اكتشف عالم الروحانيات ✦</div>
+            <h1 class="hero-title fade-in-up delay-1">
+                <span class="gradient-text">رحلة الشفاء الروحي</span>
+                <br>تبدأ من هنا
+            </h1>
+            <p class="hero-subtitle fade-in-up delay-2">
+                نقدم لك خدمات قراءة الفنجان وقراءة الكف والشفاء بالطاقة الروحانية
+                <br>لنساعدك على اكتشاف ذاتك وتحقيق التوازن الداخلي
+            </p>
+            <div class="hero-buttons fade-in-up delay-3">
+                <a href="#services" class="btn btn-primary">
+                    <span>اكتشف خدماتنا</span>
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <span>احجز جلستك</span>
+                    <i class="fas fa-calendar-alt"></i>
+                </a>
+            </div>
+            <div class="hero-scroll-indicator fade-in-up delay-4">
+                <span>اكتشف المزيد</span>
+                <div class="scroll-arrow">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </div>
+        <div class="hero-decoration">
+            <div class="floating-symbol symbol-1">☽</div>
+            <div class="floating-symbol symbol-2">✧</div>
+            <div class="floating-symbol symbol-3">⊛</div>
+            <div class="floating-symbol symbol-4">❋</div>
+            <div class="floating-symbol symbol-5">✦</div>
+            <div class="floating-symbol symbol-6">☉</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">✦ من نحن ✦</span>
+                <h2 class="section-title">رحلتنا في عالم <span class="gradient-text">الروحانيات</span></h2>
+                <p class="section-subtitle">نؤمن بأن لكل إنسان طاقة روحية فريدة تنتظر أن تُكتشف</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <div class="image-frame">
+                        <div class="mystic-circle">
+                            <svg viewBox="0 0 200 200" class="circle-svg">
+                                <circle cx="100" cy="100" r="90" fill="none" stroke="url(#gradient1)" stroke-width="1" stroke-dasharray="5,5"/>
+                                <circle cx="100" cy="100" r="70" fill="none" stroke="url(#gradient1)" stroke-width="0.5" stroke-dasharray="3,8"/>
+                                <defs>
+                                    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#c9a84c"/>
+                                        <stop offset="100%" style="stop-color:#8b5e3c"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <div class="circle-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <h3>نكشف لك أسرار الروح والطاقة</h3>
+                    <p>
+                        منذ آلاف السنين، اعتمد الإنسان على الحكمة الروحانية لفهم ذاته والعالم من حوله. 
+                        نحن في "روحانيات" نجمع بين الموروث الروحاني القديم والفهم المعاصر للطاقة 
+                        لنقدم لك تجربة فريدة تساعدك على:
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-moon"></i></div>
+                            <div class="feature-text">
+                                <h4>فهم الذات</h4>
+                                <p>اكتشف جوانب خفية من شخصيتك وطاقتك الداخلية</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                            <div class="feature-text">
+                                <h4>التوازن الداخلي</h4>
+                                <p>تحقيق الانسجام بين الجسد والعقل والروح</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-star"></i></div>
+                            <div class="feature-text">
+                                <h4>الإرشاد الروحي</h4>
+                                <p>توجيهات روحية تساعدك في اتخاذ قراراتك الحياتية</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">✦ خدماتنا ✦</span>
+                <h2 class="section-title">خدمات <span class="gradient-text">روحانية</span> متميزة</h2>
+                <p class="section-subtitle">نقدم مجموعة متنوعة من الخدمات الروحانية لمساعدتك في رحلة الاكتشاف</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal-up" data-delay="0">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>قراءة الفنجان</h3>
+                    <p>فن عريق في تفسير الرموز والأشكال المتكونة في فنجان القهوة للكشف عن أحداث الماضي والحاضر والمستقبل</p>
+                    <a href="#coffee-reading" class="service-link">
+                        <span>اعرف المزيد</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="service-card reveal-up" data-delay="1">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3>قراءة الكف</h3>
+                    <p>علم قراءة خطوط اليد وتحليل شكل الكف للكشف عن السمات الشخصية ومسار الحياة والإمكانيات المستقبلية</p>
+                    <a href="#palm-reading" class="service-link">
+                        <span>اعرف المزيد</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="service-card reveal-up" data-delay="2">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>الشفاء بالطاقة</h3>
+                    <p>تقنيات متقدمة في العلاج بالطاقة الروحانية لتنظيف الهالة وموازنة مراكز الطاقة (الشاكرات) في الجسم</p>
+                    <a href="#healing" class="service-link">
+                        <span>اعرف المزيد</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="service-card reveal-up" data-delay="3">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>العلاج بالأحجار الكريمة</h3>
+                    <p>استخدام طاقة الأحجار الكريمة والكريستالات في تعزيز الطاقة الإيجابية وتحقيق التوازن الروحي والجسدي</p>
+                    <a href="#healing" class="service-link">
+                        <span>اعرف المزيد</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="service-card reveal-up" data-delay="4">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fas fa-om"></i>
+                    </div>
+                    <h3>التأمل والاسترخاء</h3>
+                    <p>جلسات تأمل موجهة لتهدئة العقل وتصفية الذهن والوصول إلى حالات عميقة من السكينة والوعي الروحي</p>
+                    <a href="#healing" class="service-link">
+                        <span>اعرف المزيد</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="service-card reveal-up" data-delay="5">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fas fa-yin-yang"></i>
+                    </div>
+                    <h3>تنظيف الهالة</h3>
+                    <p>تقنيات خاصة لتنقية الطاقة السلبية من حول الجسم وتعزيز الحقل الطاقي الإيجابي للحماية والشفاء</p>
+                    <a href="#healing" class="service-link">
+                        <span>اعرف المزيد</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coffee Reading Section -->
+    <section id="coffee-reading" class="section coffee-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">☕ قراءة الفنجان ☕</span>
+                <h2 class="section-title">فن <span class="gradient-text">قراءة الفنجان</span></h2>
+                <p class="section-subtitle">اكتشف ما تخبئه لك رموز القهوة عن حياتك ومستقبلك</p>
+            </div>
+            <div class="coffee-content">
+                <div class="coffee-info reveal-right">
+                    <div class="info-card">
+                        <div class="info-number">01</div>
+                        <h3>ما هي قراءة الفنجان؟</h3>
+                        <p>
+                            قراءة الفنجان هي فن عريق يعود لمئات السنين، حيث يتم تفسير الأشكال 
+                            والرموز التي تتكون من بقايا القهوة في الفنجان بعد شربها. كل رمز يحمل 
+                            معنى خاصاً يرتبط بجوانب مختلفة من حياة الشخص.
+                        </p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-number">02</div>
+                        <h3>كيف تتم القراءة؟</h3>
+                        <p>
+                            بعد شرب القهوة، يُقلب الفنجان على الصحن ويُترك ليبرد. ثم يقوم القارئ 
+                            المتمرس بتفسير الأشكال والرموز المتكونة على جدران الفنجان وقاعه، 
+                            مستخدماً حدسه الروحاني وخبرته الطويلة.
+                        </p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-number">03</div>
+                        <h3>ماذا تكشف لك؟</h3>
+                        <p>
+                            تكشف قراءة الفنجان عن أحداث قادمة، مشاعر مخفية، فرص وتحديات في 
+                            الطريق، وإرشادات روحية تساعدك في اتخاذ قراراتك. إنها نافذة على 
+                            الحكمة الداخلية التي تحملها روحك.
+                        </p>
+                    </div>
+                </div>
+                <div class="coffee-visual reveal-left">
+                    <div class="coffee-cup-animation">
+                        <div class="cup-container">
+                            <div class="cup">
+                                <div class="cup-steam">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                                <div class="cup-body">
+                                    <div class="coffee-liquid"></div>
+                                    <div class="cup-symbols">
+                                        <span>☽</span>
+                                        <span>✧</span>
+                                        <span>♡</span>
+                                        <span>⊛</span>
+                                        <span>✦</span>
+                                    </div>
+                                </div>
+                                <div class="cup-handle"></div>
+                                <div class="cup-saucer"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="coffee-symbols-grid reveal">
+                <h3 class="symbols-title">رموز شائعة في الفنجان</h3>
+                <div class="symbols-container">
+                    <div class="symbol-card">
+                        <div class="symbol-icon">🐦</div>
+                        <h4>الطائر</h4>
+                        <p>يرمز للأخبار السعيدة والحرية</p>
+                    </div>
+                    <div class="symbol-card">
+                        <div class="symbol-icon">🌙</div>
+                        <h4>الهلال</h4>
+                        <p>يرمز للتجديد والبدايات الجديدة</p>
+                    </div>
+                    <div class="symbol-card">
+                        <div class="symbol-icon">❤️</div>
+                        <h4>القلب</h4>
+                        <p>يرمز للحب والعلاقات العاطفية</p>
+                    </div>
+                    <div class="symbol-card">
+                        <div class="symbol-icon">⭐</div>
+                        <h4>النجمة</h4>
+                        <p>ترمز للنجاح وتحقيق الأمنيات</p>
+                    </div>
+                    <div class="symbol-card">
+                        <div class="symbol-icon">🌳</div>
+                        <h4>الشجرة</h4>
+                        <p>ترمز للنمو والاستقرار العائلي</p>
+                    </div>
+                    <div class="symbol-card">
+                        <div class="symbol-icon">🔑</div>
+                        <h4>المفتاح</h4>
+                        <p>يرمز لحلول المشاكل والفرص الجديدة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Palm Reading Section -->
+    <section id="palm-reading" class="section palm-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">✋ قراءة الكف ✋</span>
+                <h2 class="section-title">علم <span class="gradient-text">قراءة الكف</span></h2>
+                <p class="section-subtitle">خطوط يدك تحمل أسرار شخصيتك ومسار حياتك</p>
+            </div>
+            <div class="palm-content">
+                <div class="palm-visual reveal-left">
+                    <div class="palm-illustration">
+                        <svg viewBox="0 0 300 400" class="palm-svg">
+                            <!-- Stylized hand outline -->
+                            <path d="M150,380 C80,380 40,340 40,280 L40,180 C40,160 55,150 65,150 C75,150 85,160 85,175 L85,220 
+                                     L85,120 C85,100 100,90 110,90 C120,90 135,100 135,120 L135,200 
+                                     L135,80 C135,60 150,50 160,50 C170,50 185,60 185,80 L185,200 
+                                     L185,100 C185,80 200,70 210,70 C220,70 235,80 235,100 L235,220 
+                                     L235,160 C235,140 250,130 260,130 C270,130 280,140 280,160 L280,280 
+                                     C280,340 220,380 150,380 Z" 
+                                  fill="none" stroke="url(#palmGradient)" stroke-width="2" class="palm-outline"/>
+                            <!-- Life Line -->
+                            <path d="M90,200 C100,240 120,270 140,300 C155,320 160,340 155,360" 
+                                  fill="none" stroke="#c9a84c" stroke-width="1.5" stroke-dasharray="0" class="palm-line life-line"/>
+                            <!-- Heart Line -->
+                            <path d="M90,200 C120,185 160,180 200,185 C220,188 240,195 260,210" 
+                                  fill="none" stroke="#e8b4b8" stroke-width="1.5" class="palm-line heart-line"/>
+                            <!-- Head Line -->
+                            <path d="M90,220 C120,215 150,218 180,230 C200,238 220,250 235,260" 
+                                  fill="none" stroke="#7eb8da" stroke-width="1.5" class="palm-line head-line"/>
+                            <!-- Fate Line -->
+                            <path d="M160,360 C158,320 155,280 150,240 C148,220 150,200 155,180" 
+                                  fill="none" stroke="#a8d5a2" stroke-width="1.5" class="palm-line fate-line"/>
+                            <defs>
+                                <linearGradient id="palmGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#c9a84c;stop-opacity:0.8"/>
+                                    <stop offset="100%" style="stop-color:#8b5e3c;stop-opacity:0.8"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="palm-labels">
+                            <span class="palm-label label-life" style="--label-color: #c9a84c">خط الحياة</span>
+                            <span class="palm-label label-heart" style="--label-color: #e8b4b8">خط القلب</span>
+                            <span class="palm-label label-head" style="--label-color: #7eb8da">خط العقل</span>
+                            <span class="palm-label label-fate" style="--label-color: #a8d5a2">خط القدر</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="palm-info reveal-right">
+                    <div class="palm-lines-info">
+                        <div class="line-info">
+                            <div class="line-color" style="background: #c9a84c"></div>
+                            <div class="line-details">
+                                <h4>خط الحياة</h4>
+                                <p>يدور حول قاعدة الإبهام ويكشف عن الحيوية والصحة العامة والتغييرات الكبرى في الحياة. لا يتنبأ بطول العمر بل بجودة الحياة.</p>
+                            </div>
+                        </div>
+                        <div class="line-info">
+                            <div class="line-color" style="background: #e8b4b8"></div>
+                            <div class="line-details">
+                                <h4>خط القلب</h4>
+                                <p>يمتد أعلى الكف ويكشف عن الحالة العاطفية والعلاقات والقدرة على الحب والتعبير عن المشاعر.</p>
+                            </div>
+                        </div>
+                        <div class="line-info">
+                            <div class="line-color" style="background: #7eb8da"></div>
+                            <div class="line-details">
+                                <h4>خط العقل</h4>
+                                <p>يمتد عبر وسط الكف ويكشف عن طريقة التفكير والقدرات العقلية وأسلوب اتخاذ القرارات.</p>
+                            </div>
+                        </div>
+                        <div class="line-info">
+                            <div class="line-color" style="background: #a8d5a2"></div>
+                            <div class="line-details">
+                                <h4>خط القدر</h4>
+                                <p>يمتد عمودياً في وسط الكف ويكشف عن المسار المهني والتأثيرات الخارجية على مسار الحياة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spiritual Healing Section -->
+    <section id="healing" class="section healing-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">✦ الشفاء الروحي ✦</span>
+                <h2 class="section-title">رحلة <span class="gradient-text">الشفاء</span> الروحي</h2>
+                <p class="section-subtitle">اكتشف قوة الطاقة الروحانية في تحقيق الشفاء والتوازن</p>
+            </div>
+            <div class="healing-grid">
+                <div class="healing-card reveal-up">
+                    <div class="healing-card-bg"></div>
+                    <div class="chakra-icon chakra-root">
+                        <div class="chakra-ring"></div>
+                        <span>١</span>
+                    </div>
+                    <h3>شاكرا الجذر</h3>
+                    <p class="chakra-name">Muladhara</p>
+                    <p>مركز الأمان والاستقرار. يرتبط بالشعور بالأمان والانتماء والطاقة الجسدية الأساسية.</p>
+                    <div class="chakra-color" style="background: #ff0000"></div>
+                </div>
+                <div class="healing-card reveal-up">
+                    <div class="healing-card-bg"></div>
+                    <div class="chakra-icon chakra-sacral">
+                        <div class="chakra-ring"></div>
+                        <span>٢</span>
+                    </div>
+                    <h3>شاكرا العجز</h3>
+                    <p class="chakra-name">Svadhisthana</p>
+                    <p>مركز الإبداع والعواطف. يرتبط بالمشاعر والعلاقات والطاقة الإبداعية والمتعة.</p>
+                    <div class="chakra-color" style="background: #ff7f00"></div>
+                </div>
+                <div class="healing-card reveal-up">
+                    <div class="healing-card-bg"></div>
+                    <div class="chakra-icon chakra-solar">
+                        <div class="chakra-ring"></div>
+                        <span>٣</span>
+                    </div>
+                    <h3>شاكرا الضفيرة الشمسية</h3>
+                    <p class="chakra-name">Manipura</p>
+                    <p>مركز القوة الشخصية. يرتبط بالثقة بالنفس والإرادة والقدرة على التحكم في الحياة.</p>
+                    <div class="chakra-color" style="background: #ffff00"></div>
+                </div>
+                <div class="healing-card reveal-up">
+                    <div class="healing-card-bg"></div>
+                    <div class="chakra-icon chakra-heart">
+                        <div class="chakra-ring"></div>
+                        <span>٤</span>
+                    </div>
+                    <h3>شاكرا القلب</h3>
+                    <p class="chakra-name">Anahata</p>
+                    <p>مركز الحب والرحمة. يرتبط بالقدرة على الحب والتسامح والتعاطف مع الآخرين.</p>
+                    <div class="chakra-color" style="background: #00ff00"></div>
+                </div>
+                <div class="healing-card reveal-up">
+                    <div class="healing-card-bg"></div>
+                    <div class="chakra-icon chakra-throat">
+                        <div class="chakra-ring"></div>
+                        <span>٥</span>
+                    </div>
+                    <h3>شاكرا الحلق</h3>
+                    <p class="chakra-name">Vishuddha</p>
+                    <p>مركز التعبير والتواصل. يرتبط بالقدرة على التعبير عن الذات والصدق والتواصل الفعال.</p>
+                    <div class="chakra-color" style="background: #00bfff"></div>
+                </div>
+                <div class="healing-card reveal-up">
+                    <div class="healing-card-bg"></div>
+                    <div class="chakra-icon chakra-third-eye">
+                        <div class="chakra-ring"></div>
+                        <span>٦</span>
+                    </div>
+                    <h3>شاكرا العين الثالثة</h3>
+                    <p class="chakra-name">Ajna</p>
+                    <p>مركز الحدس والبصيرة. يرتبط بالحكمة الداخلية والحدس والقدرة على رؤية ما وراء الظاهر.</p>
+                    <div class="chakra-color" style="background: #4b0082"></div>
+                </div>
+                <div class="healing-card reveal-up chakra-crown-card">
+                    <div class="healing-card-bg"></div>
+                    <div class="chakra-icon chakra-crown">
+                        <div class="chakra-ring"></div>
+                        <span>٧</span>
+                    </div>
+                    <h3>شاكرا التاج</h3>
+                    <p class="chakra-name">Sahasrara</p>
+                    <p>مركز الوعي الكوني. يرتبط بالاتصال بالوعي الأعلى والحكمة الروحية والتنوير.</p>
+                    <div class="chakra-color" style="background: #9400d3"></div>
+                </div>
+            </div>
+
+            <!-- Healing Process -->
+            <div class="healing-process reveal">
+                <h3 class="process-title">مراحل <span class="gradient-text">الشفاء الروحي</span></h3>
+                <div class="process-timeline">
+                    <div class="process-step">
+                        <div class="step-number">١</div>
+                        <div class="step-content">
+                            <h4>التقييم الطاقي</h4>
+                            <p>نبدأ بتقييم شامل لحالتك الطاقية وتحديد مراكز الطاقة التي تحتاج إلى علاج</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">٢</div>
+                        <div class="step-content">
+                            <h4>تنظيف الطاقة</h4>
+                            <p>إزالة الطاقات السلبية والعوائق التي تمنع التدفق الطبيعي للطاقة في جسمك</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">٣</div>
+                        <div class="step-content">
+                            <h4>موازنة الشاكرات</h4>
+                            <p>إعادة توازن مراكز الطاقة السبعة لتحقيق الانسجام بين الجسد والروح</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">٤</div>
+                        <div class="step-content">
+                            <h4>التعزيز والحماية</h4>
+                            <p>تعزيز الطاقة الإيجابية وإنشاء درع حماية طاقي يحافظ على توازنك</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Counter -->
+    <section class="section stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item reveal-up">
+                    <div class="stat-number" data-target="1500">0</div>
+                    <div class="stat-label">عميل سعيد</div>
+                    <div class="stat-icon"><i class="fas fa-smile"></i></div>
+                </div>
+                <div class="stat-item reveal-up">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">سنة خبرة</div>
+                    <div class="stat-icon"><i class="fas fa-award"></i></div>
+                </div>
+                <div class="stat-item reveal-up">
+                    <div class="stat-number" data-target="3000">0</div>
+                    <div class="stat-label">جلسة قراءة</div>
+                    <div class="stat-icon"><i class="fas fa-book-open"></i></div>
+                </div>
+                <div class="stat-item reveal-up">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">نسبة الرضا %</div>
+                    <div class="stat-icon"><i class="fas fa-heart"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">✦ آراء العملاء ✦</span>
+                <h2 class="section-title">ماذا يقول <span class="gradient-text">عملاؤنا</span></h2>
+                <p class="section-subtitle">تجارب حقيقية من أشخاص عاشوا رحلة الاكتشاف الروحي معنا</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"تجربة مذهلة في قراءة الفنجان! كل ما أخبرتني به تحقق بالفعل. أنصح الجميع بتجربة هذه الخدمة الرائعة."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">س</div>
+                            <div class="author-info">
+                                <h4>سارة أحمد</h4>
+                                <span>قراءة الفنجان</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"جلسة الشفاء بالطاقة غيرت حياتي بالكامل. شعرت بسلام داخلي لم أشعر به من قبل. شكراً لكم على هذه التجربة."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">م</div>
+                            <div class="author-info">
+                                <h4>محمد خالد</h4>
+                                <span>الشفاء بالطاقة</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"قراءة الكف كانت دقيقة جداً وساعدتني على فهم نفسي بشكل أعمق. قارئة محترفة وذات خبرة عالية."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">ن</div>
+                            <div class="author-info">
+                                <h4>نور حسين</h4>
+                                <span>قراءة الكف</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"العلاج بالأحجار الكريمة كان مميزاً. أشعر بتحسن كبير في مستوى طاقتي وتركيزي. تجربة أنصح بها بشدة!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">ل</div>
+                            <div class="author-info">
+                                <h4>ليلى عبدالله</h4>
+                                <span>العلاج بالأحجار</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="testimonial-btn prev-btn" id="prevBtn" aria-label="السابق">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <div class="testimonial-dots" id="testimonialDots"></div>
+                    <button class="testimonial-btn next-btn" id="nextBtn" aria-label="التالي">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="cta-bg">
+            <div class="cta-particles"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content reveal">
+                <h2>هل أنت مستعد لبدء رحلتك الروحانية؟</h2>
+                <p>احجز جلستك الأولى الآن واكتشف عالماً جديداً من المعرفة والشفاء</p>
+                <a href="#contact" class="btn btn-primary btn-large">
+                    <span>احجز الآن</span>
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">✦ تواصل معنا ✦</span>
+                <h2 class="section-title">ابدأ <span class="gradient-text">رحلتك</span> معنا</h2>
+                <p class="section-subtitle">نحن هنا لمساعدتك. تواصل معنا لحجز جلستك أو لأي استفسار</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal-right">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>اتصل بنا</h4>
+                            <p dir="ltr">+966 50 000 0000</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>واتساب</h4>
+                            <p dir="ltr">+966 50 000 0000</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>البريد الإلكتروني</h4>
+                            <p>info@raw7aneyat.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>ساعات العمل</h4>
+                            <p>يومياً من ١٠ صباحاً - ١٠ مساءً</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="تويتر"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="تيك توك"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal-left">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">الاسم الكامل</label>
+                            <input type="text" id="name" name="name" required placeholder="أدخل اسمك الكامل">
+                            <span class="form-icon"><i class="fas fa-user"></i></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="أدخل رقم هاتفك" dir="ltr">
+                            <span class="form-icon"><i class="fas fa-phone"></i></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">الخدمة المطلوبة</label>
+                            <select id="service" name="service" required>
+                                <option value="" disabled selected>اختر الخدمة</option>
+                                <option value="coffee">قراءة الفنجان</option>
+                                <option value="palm">قراءة الكف</option>
+                                <option value="energy">الشفاء بالطاقة</option>
+                                <option value="crystals">العلاج بالأحجار الكريمة</option>
+                                <option value="meditation">التأمل والاسترخاء</option>
+                                <option value="aura">تنظيف الهالة</option>
+                            </select>
+                            <span class="form-icon"><i class="fas fa-list"></i></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">رسالتك</label>
+                            <textarea id="message" name="message" rows="4" placeholder="اكتب رسالتك أو استفسارك هنا..."></textarea>
+                            <span class="form-icon textarea-icon"><i class="fas fa-pen"></i></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>إرسال الرسالة</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <span class="logo-icon">✦</span>
+                            <span class="logo-text">روحانيات</span>
+                        </div>
+                        <p>موقع متخصص في الشفاء الروحي وقراءة الفنجان والكف. نساعدك على اكتشاف ذاتك وتحقيق التوازن الداخلي.</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>روابط سريعة</h4>
+                        <ul>
+                            <li><a href="#home">الرئيسية</a></li>
+                            <li><a href="#about">من نحن</a></li>
+                            <li><a href="#services">خدماتنا</a></li>
+                            <li><a href="#contact">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>خدماتنا</h4>
+                        <ul>
+                            <li><a href="#coffee-reading">قراءة الفنجان</a></li>
+                            <li><a href="#palm-reading">قراءة الكف</a></li>
+                            <li><a href="#healing">الشفاء بالطاقة</a></li>
+                            <li><a href="#healing">العلاج بالأحجار</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>تابعنا</h4>
+                        <div class="footer-social">
+                            <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="تويتر"><i class="fab fa-x-twitter"></i></a>
+                            <a href="#" aria-label="تيك توك"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 روحانيات. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
